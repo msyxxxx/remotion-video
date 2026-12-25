@@ -82,7 +82,7 @@ const MyVideo: React.FC = () => {
 export const RemotionRoot: React.FC = () => {
   return (
     <Composition
-      id="Video"
+      id="MyComp"
       component={MyVideo}
       width={1080}
       height={1920}
